@@ -10,7 +10,6 @@ Requirements go here:
 * Epic 4- Partnerships
 1. Display organizations that we partner with.
 2. Display sponsorship opportunities
-3. Display sponsorship opportunities
 * Epic 5- Events
 1. Display all confirmed golf related events
 2. Display details of the events
