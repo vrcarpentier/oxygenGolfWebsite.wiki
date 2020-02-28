@@ -22,7 +22,8 @@ Requirements go here:
 * Epic 7- Registration
 1. Golf outing and non golf outing registration templates
 2. Online Payment
-* Epic 8- Homdel Golf League
+******Low Priority******
+Epic 8- Homdel Golf League
 1. Link to their website 
 2. Information about them
 3. Our support of them
